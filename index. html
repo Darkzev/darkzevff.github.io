@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Darkzev FF</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#0d1117;
+color:white;
+text-align:center;
+}
+
+header{
+background:#0066ff;
+padding:30px;
+}
+
+h1{
+font-size:45px;
+margin:0;
+}
+
+p{
+font-size:18px;
+}
+
+section{
+padding:25px;
+}
+
+.card{
+background:#161b22;
+margin:20px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 15px #0066ff;
+}
+
+button{
+background:#0066ff;
+color:white;
+border:none;
+padding:15px 30px;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0050cc;
+}
+
+footer{
+padding:20px;
+background:#000;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>🎮 DARKZEV FF 🎮</h1>
+<p>Creador de Contenido de Free Fire</p>
+</header>
+
+<section>
+
+<div class="card">
+<h2>🔥 Bienvenido</h2>
+<p>Gameplays, consejos, torneos, sorteos y mucho más.</p>
+</div>
+
+<div class="card">
+<h2>💎 Recargas</h2>
+
+<p>100 💎 = $1.50</p>
+<p>310 💎 = $3.50</p>
+<p>520 💎 = $5.50</p>
+<p>1060 💎 = $10.50</p>
+<p>2180 💎 = $20.50</p>
+<p>5600 💎 = $50.50</p>
+
+</div>
+
+<div class="card">
+<h2>📲 Contáctame</h2>
+
+<p>WhatsApp</p>
+
+<h2>0988508304</h2>
+
+<a href="https://wa.me/593988508304">
+<button>Escríbeme</button>
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>© 2026 Darkzev FF</h3>
+
+</footer>
+
+</body>
+</html>
